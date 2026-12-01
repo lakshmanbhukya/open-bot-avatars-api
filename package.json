@@ -29,7 +29,7 @@
     "sugar-high": "2.7.0"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "1.2.0",
+    "@napi-rs/canvas": "1.2.1",
     "@playwright/test": "1.58.2",
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
